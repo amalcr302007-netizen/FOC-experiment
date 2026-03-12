@@ -5,8 +5,8 @@ body {
 }
 
 header {
-    background-color: cyan;
-    color:yellow;
+    background-color: yellow;
+    color:red;
     text-align: center;
     padding: 20px;
 }
@@ -28,7 +28,7 @@ nav ul li {
 
 nav ul li a {
     color: green;
-    text-decoration: none;
+    text-decoration: italics;
 }
 
 .content {
