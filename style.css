@@ -5,14 +5,14 @@ body {
 }
 
 header {
-    background-color: #333;
-    color: white;
+    background-color: cyan;
+    color:yellow;
     text-align: center;
     padding: 20px;
 }
 
 nav {
-    background-color: #555;
+    background-color:cyan;
 }
 
 nav ul {
@@ -27,7 +27,7 @@ nav ul li {
 }
 
 nav ul li a {
-    color: white;
+    color: green;
     text-decoration: none;
 }
 
@@ -44,7 +44,7 @@ nav ul li a {
 }
 
 .box {
-    background: white;
+    background: pink;
     padding: 20px;
     width: 200px;
     border: 1px solid #ddd;
@@ -52,7 +52,7 @@ nav ul li a {
 
 footer {
     text-align: center;
-    background: #333;
+    background: cyan;
     color: white;
     padding: 10px;
 }
